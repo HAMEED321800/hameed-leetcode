@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0207-course-schedule) |
+| [0543-diameter-of-binary-tree](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
@@ -126,4 +127,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
+## Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
