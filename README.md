@@ -49,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0021-merge-two-sorted-lists) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0021-merge-two-sorted-lists) |
 ## Array
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
