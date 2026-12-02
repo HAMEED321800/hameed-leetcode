@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
+| [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Sorting
 |  |
 | ------- |
@@ -65,12 +66,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
+| [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Hash Table
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
+| [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Math
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
+| [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 <!---LeetCode Topics End-->
