@@ -91,14 +91,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Topological Sort
 |  |
@@ -111,13 +114,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
