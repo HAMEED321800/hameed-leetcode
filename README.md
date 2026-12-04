@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
 | [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0520-detect-capital](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0520-detect-capital) |
 | [0551-student-attendance-record-i](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0551-student-attendance-record-i) |
 | [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
