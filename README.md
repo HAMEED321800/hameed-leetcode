@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0551-student-attendance-record-i) |
+| [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
+| [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1480-running-sum-of-1d-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Math
 |  |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 ## Graph Theory
 |  |
 | ------- |
@@ -355,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
