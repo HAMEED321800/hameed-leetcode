@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
+| [0789-escape-the-ghosts](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0789-escape-the-ghosts) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1480-running-sum-of-1d-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
+| [0789-escape-the-ghosts](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0789-escape-the-ghosts) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 ## Binary Search
 |  |
