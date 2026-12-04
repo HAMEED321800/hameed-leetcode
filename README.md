@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0055-jump-game) |
 | [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
