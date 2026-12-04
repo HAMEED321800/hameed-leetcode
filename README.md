@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
+| [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [1480-running-sum-of-1d-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -240,5 +241,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
