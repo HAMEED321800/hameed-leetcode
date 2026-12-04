@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 | [2321-maximum-score-of-spliced-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2321-maximum-score-of-spliced-array) |
 ## Manacher
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 | [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 ## Graph Theory
@@ -258,4 +261,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
