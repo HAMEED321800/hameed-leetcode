@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
+| [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
+| [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Hash Table
 |  |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
