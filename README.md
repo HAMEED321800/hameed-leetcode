@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
 | [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
+| [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 ## Binary Search
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -329,4 +332,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
