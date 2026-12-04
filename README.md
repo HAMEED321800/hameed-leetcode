@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1480-running-sum-of-1d-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
 | [0451-sort-characters-by-frequency](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0055-jump-game) |
 | [0420-strong-password-checker](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0420-strong-password-checker) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Hash Table
 |  |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 ## Design
 |  |
 | ------- |
@@ -329,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0768-max-chunks-to-make-sorted-ii) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
