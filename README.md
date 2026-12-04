@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 | [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0232-implement-queue-using-stacks](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
@@ -277,4 +279,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
