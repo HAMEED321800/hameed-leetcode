@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0322-coin-change) |
 | [0407-trapping-rain-water-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1901-find-a-peak-element-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Matrix
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0232-implement-queue-using-stacks](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
 ## Design
 |  |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -363,4 +367,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0752-open-the-lock) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
