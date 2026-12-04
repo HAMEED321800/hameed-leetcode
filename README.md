@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## String
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 ## Greedy
