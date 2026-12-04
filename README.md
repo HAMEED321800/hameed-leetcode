@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0072-edit-distance) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
