@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0036-valid-sudoku](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 ## Math
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0036-valid-sudoku) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Depth-First Search
