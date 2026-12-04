@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0010-regular-expression-matching) |
+| [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [2321-maximum-score-of-spliced-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2321-maximum-score-of-spliced-array) |
 ## Manacher
 |  |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
@@ -222,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
