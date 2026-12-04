@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0031-next-permutation) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0049-group-anagrams) |
 | [0733-flood-fill](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [1901-find-a-peak-element-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Matrix
 |  |
