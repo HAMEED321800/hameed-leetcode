@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0012-integer-to-roman) |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0789-escape-the-ghosts) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 ## Euclidean Algorithm
 |  |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0682-baseball-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
