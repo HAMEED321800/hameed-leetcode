@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0072-edit-distance) |
+| [0118-pascals-triangle](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0118-pascals-triangle](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0198-house-robber) |
