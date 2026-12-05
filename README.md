@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2321-maximum-score-of-spliced-array](https://github.com/HAMEED321800/hameed-leetcode/tree/master/2321-maximum-score-of-spliced-array) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/HAMEED321800/hameed-leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Sorting
 |  |
 | ------- |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0789-escape-the-ghosts) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/HAMEED321800/hameed-leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Binary Search
 |  |
 | ------- |
