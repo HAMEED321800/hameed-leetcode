@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0258-add-digits) |
 | [0781-rabbits-in-forest](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/HAMEED321800/hameed-leetcode/tree/master/0789-escape-the-ghosts) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1447-simplified-fractions](https://github.com/HAMEED321800/hameed-leetcode/tree/master/1447-simplified-fractions) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/HAMEED321800/hameed-leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Binary Search
